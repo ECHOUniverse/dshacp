@@ -333,4 +333,4 @@ npm test        # 跑测试
 
 ## 许可证
 
-MIT —— 见 [`LICENSE`](LICENSE)。
+MITNC-1.0 —— 见 [`LICENSE`](LICENSE)。
