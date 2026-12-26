@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Phase 4 e2e tests: config options (model/thinking/mode), slash commands,
 // MCP forwarding, and elicitation over the built bin (SDK client over stdio,
 // like Zed). Prompt tests need a real model credential and skip without one.

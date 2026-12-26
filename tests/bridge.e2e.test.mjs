@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // End-to-end protocol tests against the built bin (like Zed: SDK client over
 // stdio). Prompt tests need a real model credential and skip without one.
 import { test, before, after } from 'node:test'

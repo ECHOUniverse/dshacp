@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Settlement-gate e2e tests (prompt-settlement background-work note): a prompt
 // whose turn ends but which spawned a background job must NOT settle `end_turn`
 // before the owned job converges (or the background-settle timeout forces it).

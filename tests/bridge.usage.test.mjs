@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Usage-accounting unit tests (no model, no process). `accumulateUsage`'s two
 // pure seams: `usedTokens` (the context-occupancy total behind `usage_update` —
 // a SNAPSHOT of the latest step, `used = input + cacheRead + (output −

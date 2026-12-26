@@ -1,5 +1,7 @@
 # DSHACP — Use DeepSeek inside Zed
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 > DSHACP is a **plugin** for DeepSeek Harness (DSH). Once installed, you can chat
 > with DeepSeek directly inside the [Zed](https://zed.dev) editor and have it read
 > files, write code, and run commands for you.
@@ -389,4 +391,4 @@ the registry release:
 
 ## License
 
-MITNC-1.0 — see [`LICENSE`](LICENSE).
+MITNC-1.1 — see [`LICENSE`](LICENSE).

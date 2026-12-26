@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Debug P2-1: workflow tool_call cards (kind `other`, running → completed) + allow_always.
 import { spawn } from 'node:child_process'
 import { Readable, Writable } from 'node:stream'

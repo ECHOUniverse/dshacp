@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Debug resume: prompt a secret word, close, resume, ask again.
 import { spawn } from 'node:child_process'
 import { Readable, Writable } from 'node:stream'

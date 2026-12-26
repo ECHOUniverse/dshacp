@@ -1,5 +1,7 @@
 # DSHACP — 让 Zed 用上 DeepSeek
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 > DSHACP 是 DeepSeek Harness（DSH）的一个**插件**。装好之后，你就能在
 > [Zed](https://zed.dev) 编辑器里直接和 DeepSeek 对话、让它帮你读文件、写代码、跑命令。
 
@@ -333,4 +335,4 @@ npm test        # 跑测试
 
 ## 许可证
 
-MITNC-1.0 —— 见 [`LICENSE`](LICENSE)。
+MITNC-1.1 —— 见 [`LICENSE`](LICENSE)。

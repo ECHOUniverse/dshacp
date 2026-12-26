@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # Install a local build of @hanxu131/dshacp into ~/.dsh/profiles/dshacp for Zed testing.
 #
 # Do NOT `npm link` the source tree: its node_modules/ pins a second copy of

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 // Minimal MCP stdio server for the MCP-forwarding e2e test: speaks the MCP
 // JSON-RPC handshake and serves one tool (`fixture_echo`). Not a product
 // file — the bridge under test must be able to forward it like any stdio
