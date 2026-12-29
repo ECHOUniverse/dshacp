@@ -273,7 +273,7 @@ npm install -g @hanxu131/dshacp
 ### 从源码构建（给开发者）
 
 ```sh
-git clone git@github.com:ECHOUniverse/dshacp.git
+git clone git@github.com:ekolyn/dshacp.git
 cd dshacp
 npm install
 npm run build   # 编译 TypeScript

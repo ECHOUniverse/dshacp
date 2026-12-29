@@ -39,7 +39,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ECHOUniverse/dshacp.git"
+    "url": "git+https://github.com/ekolyn/dshacp.git"
   },
   "dsh": {
     "bundle": {

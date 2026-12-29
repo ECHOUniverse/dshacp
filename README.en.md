@@ -324,7 +324,7 @@ identical to the plugin method.
 ### Build from source (for developers)
 
 ```sh
-git clone git@github.com:ECHOUniverse/dshacp.git
+git clone git@github.com:ekolyn/dshacp.git
 cd dshacp
 npm install
 npm run build   # compile TypeScript
